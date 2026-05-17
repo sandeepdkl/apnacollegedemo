@@ -1,3 +1,3 @@
 # apnacollegedemo
 Git Repo
-<br> Author - Sandeep
+<br> Author - Sandeep Dhakal
